@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,7 +7,7 @@
     <link rel="icon" href="images/iconebarrasuperior.ico?v=2" type="image/x-icon">
     <link rel="shortcut icon" href="images/iconebarrasuperior.ico?v=2" type="image/x-icon">
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;700&display=swap" rel="stylesheet">
-    <link href="templatemo-electric-xtra.css?v=7" rel="stylesheet">
+    <link href="templatemo-electric-xtra.css?v=11" rel="stylesheet">
 <!--
 
 TemplateMo 596 Electric Xtra
@@ -16,8 +16,14 @@ https://templatemo.com/tm-596-electric-xtra
 
 -->
 </head>
-<body>
-    <canvas class="entry-model-canvas" id="entryModelCanvas" aria-hidden="true"></canvas>
+<body class="intro-active">
+    <div class="entry-cover" id="entryCover" aria-label="Entrada Web Pulse">
+        <img class="entry-cover-bg" src="images/entrada.png" alt="">
+        <div class="entry-energy" aria-hidden="true"></div>
+        <img class="entry-fallback-logo" src="images/ChatGPT Image 17 de mai. de 2026, 19_56_02.png" alt="Logo Web Pulse">
+        <canvas class="entry-model-canvas" id="entryModelCanvas" aria-label="Logo 3D Web Pulse"></canvas>
+        <button class="entry-access-button" id="entryAccessButton" type="button">Entrar no site</button>
+    </div>
 
     <!-- Animated Grid Background -->
     <div class="grid-bg"></div>
@@ -60,7 +66,6 @@ https://templatemo.com/tm-596-electric-xtra
     <!-- Hero Section -->
     <section class="hero" id="home">
         <img class="hero-original-logo" src="images/ChatGPT Image 17 de mai. de 2026, 19_56_02.png" alt="Logo WebPulse">
-        <canvas class="entry-model-canvas" id="entryModelCanvas" aria-hidden="true"></canvas>
         <div class="hero-content">
             <div class="text-rotator">
                 <div class="text-set active">
@@ -234,7 +239,7 @@ https://templatemo.com/tm-596-electric-xtra
     <section class="portfolio" id="portfolio">
         <div class="portfolio-header">
             <p class="portfolio-kicker">Portfólio</p>
-            <h2>Sites que geram resultados</h2>
+            <h2 data-text="Sites que geram resultados">Sites que geram resultados</h2>
             <p>Soluções completas e estratégicas para transformar visitantes em clientes e impulsionar o crescimento do seu negócio.</p>
         </div>
         <div class="portfolio-grid">
@@ -242,13 +247,13 @@ https://templatemo.com/tm-596-electric-xtra
                 <div class="portfolio-card-icon">▣</div>
                 <h3>Landing Page</h3>
                 <div class="portfolio-mockups">
-                    <button class="portfolio-mockup" type="button" data-full="images/mockup_landing1.png" data-title="Landing Page 01">
-                        <img src="images/mockup_landing1.png" alt="Mockup Landing Page 01">
-                        <span>mockup_landing1.png</span>
+                    <button class="portfolio-mockup" type="button" data-full="images/portfolio/portfolio (1).png" data-title="Landing Page 01">
+                        <img src="images/portfolio/portfolio (1).png" alt="Mockup Landing Page 01">
+                        <span>Landing Page 01</span>
                     </button>
-                    <button class="portfolio-mockup" type="button" data-full="images/mockup_landing2.png" data-title="Landing Page 02">
-                        <img src="images/mockup_landing2.png" alt="Mockup Landing Page 02">
-                        <span>mockup_landing2.png</span>
+                    <button class="portfolio-mockup" type="button" data-full="images/portfolio/portfolio (2).png" data-title="Landing Page 02">
+                        <img src="images/portfolio/portfolio (2).png" alt="Mockup Landing Page 02">
+                        <span>Landing Page 02</span>
                     </button>
                 </div>
                 <div class="portfolio-overlay">
@@ -260,13 +265,13 @@ https://templatemo.com/tm-596-electric-xtra
                 <div class="portfolio-card-icon">◇</div>
                 <h3>Institucional</h3>
                 <div class="portfolio-mockups">
-                    <button class="portfolio-mockup" type="button" data-full="images/mockup_institucional1.png" data-title="Institucional 01">
-                        <img src="images/mockup_institucional1.png" alt="Mockup Institucional 01">
-                        <span>mockup_institucional1.png</span>
+                    <button class="portfolio-mockup" type="button" data-full="images/portfolio/portfolio (3).png" data-title="Institucional 01">
+                        <img src="images/portfolio/portfolio (3).png" alt="Mockup Institucional 01">
+                        <span>Institucional 01</span>
                     </button>
-                    <button class="portfolio-mockup" type="button" data-full="images/mockup_institucional2.png" data-title="Institucional 02">
-                        <img src="images/mockup_institucional2.png" alt="Mockup Institucional 02">
-                        <span>mockup_institucional2.png</span>
+                    <button class="portfolio-mockup" type="button" data-full="images/portfolio/portfolio (4).png" data-title="Institucional 02">
+                        <img src="images/portfolio/portfolio (4).png" alt="Mockup Institucional 02">
+                        <span>Institucional 02</span>
                     </button>
                 </div>
                 <div class="portfolio-overlay">
@@ -278,17 +283,17 @@ https://templatemo.com/tm-596-electric-xtra
                 <div class="portfolio-card-icon">▤</div>
                 <h3>Catálogo / E-commerce</h3>
                 <div class="portfolio-mockups portfolio-mockups-three">
-                    <button class="portfolio-mockup" type="button" data-full="images/mockup_catalogo1.png" data-title="Catálogo 01">
-                        <img src="images/mockup_catalogo1.png" alt="Mockup Catálogo 01">
-                        <span>mockup_catalogo1.png</span>
+                    <button class="portfolio-mockup" type="button" data-full="images/portfolio/portfolio (5).png" data-title="Catálogo 01">
+                        <img src="images/portfolio/portfolio (5).png" alt="Mockup Catálogo 01">
+                        <span>Catálogo 01</span>
                     </button>
-                    <button class="portfolio-mockup" type="button" data-full="images/mockup_catalogo2.png" data-title="Catálogo 02">
-                        <img src="images/mockup_catalogo2.png" alt="Mockup Catálogo 02">
-                        <span>mockup_catalogo2.png</span>
+                    <button class="portfolio-mockup" type="button" data-full="images/portfolio/portfolio (6).png" data-title="Catálogo 02">
+                        <img src="images/portfolio/portfolio (6).png" alt="Mockup Catálogo 02">
+                        <span>Catálogo 02</span>
                     </button>
-                    <button class="portfolio-mockup" type="button" data-full="images/mockup_catalogo3.png" data-title="Catálogo 03">
-                        <img src="images/mockup_catalogo3.png" alt="Mockup Catálogo 03">
-                        <span>mockup_catalogo3.png</span>
+                    <button class="portfolio-mockup" type="button" data-full="images/portfolio/portfolio (7).png" data-title="Catálogo 03">
+                        <img src="images/portfolio/portfolio (7).png" alt="Mockup Catálogo 03">
+                        <span>Catálogo 03</span>
                     </button>
                 </div>
                 <div class="portfolio-overlay">
@@ -300,13 +305,13 @@ https://templatemo.com/tm-596-electric-xtra
                 <div class="portfolio-card-icon">◷</div>
                 <h3>Eventos</h3>
                 <div class="portfolio-mockups">
-                    <button class="portfolio-mockup" type="button" data-full="images/mockup_eventos1.png" data-title="Eventos 01">
-                        <img src="images/mockup_eventos1.png" alt="Mockup Eventos 01">
-                        <span>mockup_eventos1.png</span>
+                    <button class="portfolio-mockup" type="button" data-full="images/portfolio/portfolio (8).png" data-title="Eventos 01">
+                        <img src="images/portfolio/portfolio (8).png" alt="Mockup Eventos 01">
+                        <span>Eventos 01</span>
                     </button>
-                    <button class="portfolio-mockup" type="button" data-full="images/mockup_eventos2.png" data-title="Eventos 02">
-                        <img src="images/mockup_eventos2.png" alt="Mockup Eventos 02">
-                        <span>mockup_eventos2.png</span>
+                    <button class="portfolio-mockup" type="button" data-full="images/portfolio/portfolio (1).png" data-title="Eventos 02">
+                        <img src="images/portfolio/portfolio (1).png" alt="Mockup Eventos 02">
+                        <span>Eventos 02</span>
                     </button>
                 </div>
                 <div class="portfolio-overlay">
@@ -318,17 +323,17 @@ https://templatemo.com/tm-596-electric-xtra
                 <div class="portfolio-card-icon">◇</div>
                 <h3>Vendas de roupas / Vestidos</h3>
                 <div class="portfolio-mockups portfolio-mockups-three">
-                    <button class="portfolio-mockup" type="button" data-full="images/mockup_roupas1.png" data-title="Roupas 01">
-                        <img src="images/mockup_roupas1.png" alt="Mockup Roupas 01">
-                        <span>mockup_roupas1.png</span>
+                    <button class="portfolio-mockup" type="button" data-full="images/portfolio/portfolio (2).png" data-title="Roupas 01">
+                        <img src="images/portfolio/portfolio (2).png" alt="Mockup Roupas 01">
+                        <span>Roupas 01</span>
                     </button>
-                    <button class="portfolio-mockup" type="button" data-full="images/mockup_vestidos1.png" data-title="Vestidos 01">
-                        <img src="images/mockup_vestidos1.png" alt="Mockup Vestidos 01">
-                        <span>mockup_vestidos1.png</span>
+                    <button class="portfolio-mockup" type="button" data-full="images/portfolio/portfolio (3).png" data-title="Vestidos 01">
+                        <img src="images/portfolio/portfolio (3).png" alt="Mockup Vestidos 01">
+                        <span>Vestidos 01</span>
                     </button>
-                    <button class="portfolio-mockup" type="button" data-full="images/mockup_vestidos2.png" data-title="Vestidos 02">
-                        <img src="images/mockup_vestidos2.png" alt="Mockup Vestidos 02">
-                        <span>mockup_vestidos2.png</span>
+                    <button class="portfolio-mockup" type="button" data-full="images/portfolio/portfolio (4).png" data-title="Vestidos 02">
+                        <img src="images/portfolio/portfolio (4).png" alt="Mockup Vestidos 02">
+                        <span>Vestidos 02</span>
                     </button>
                 </div>
                 <div class="portfolio-overlay">
@@ -340,13 +345,13 @@ https://templatemo.com/tm-596-electric-xtra
                 <div class="portfolio-card-icon">▥</div>
                 <h3>Fintech / Dashboards</h3>
                 <div class="portfolio-mockups">
-                    <button class="portfolio-mockup" type="button" data-full="images/mockup_fintech1.png" data-title="Fintech 01">
-                        <img src="images/mockup_fintech1.png" alt="Mockup Fintech 01">
-                        <span>mockup_fintech1.png</span>
+                    <button class="portfolio-mockup" type="button" data-full="images/portfolio/portfolio (5).png" data-title="Fintech 01">
+                        <img src="images/portfolio/portfolio (5).png" alt="Mockup Fintech 01">
+                        <span>Fintech 01</span>
                     </button>
-                    <button class="portfolio-mockup" type="button" data-full="images/mockup_fintech2.png" data-title="Fintech 02">
-                        <img src="images/mockup_fintech2.png" alt="Mockup Fintech 02">
-                        <span>mockup_fintech2.png</span>
+                    <button class="portfolio-mockup" type="button" data-full="images/portfolio/portfolio (6).png" data-title="Fintech 02">
+                        <img src="images/portfolio/portfolio (6).png" alt="Mockup Fintech 02">
+                        <span>Fintech 02</span>
                     </button>
                 </div>
                 <div class="portfolio-overlay">
@@ -359,7 +364,7 @@ https://templatemo.com/tm-596-electric-xtra
     <div class="portfolio-modal" id="portfolioModal" aria-hidden="true">
         <button class="portfolio-modal-close" id="portfolioModalClose" type="button" aria-label="Fechar">×</button>
         <div class="portfolio-modal-content">
-            <img id="portfolioModalImage" src="" alt="">
+            <img id="portfolioModalImage" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="">
             <p id="portfolioModalTitle"></p>
         </div>
     </div>
@@ -386,7 +391,7 @@ https://templatemo.com/tm-596-electric-xtra
                         <label for="message">Mensagem</label>
                         <textarea id="message" name="message" required></textarea>
                     </div>
-                    <button type="submit" class="submit-btn">Enviar Menssagem</button>
+                    <button type="submit" class="submit-btn">Enviar Mensagem</button>
                 </form>
             </div>
         </div>
@@ -396,13 +401,36 @@ https://templatemo.com/tm-596-electric-xtra
     <footer>
         <div class="footer-content">
             <div class="footer-links">
-                <a href="#privacy">Privacy Policy</a>
-                <a href="#terms">Terms of Service</a>
-                <a href="#careers">Careers</a>
+                <a href="#privacy">Política de Privacidade</a>
+                <a href="#terms">Termos de Serviço</a>
+                <a href="#contact">Contato</a>
             </div>
-            <p class="copyright">© 2025 ELECTRIC XTRA. All rights reserved. Building tomorrow, today. | Design: <a href="https://templatemo.com" target="_blank" rel="nofollow noopener">TemplateMo</a></p>
+            <p class="copyright">© 2026 WEB PULSE. Todos os direitos reservados.</p>
         </div>
     </footer>
+
+    <div class="chat-agent-wrap">
+    <button class="chat-agent" id="chatAgentButton" type="button" aria-label="Abrir opções de atendimento" aria-expanded="false" aria-controls="chatAgentMenu">
+        <span class="chat-agent-bubble">Precisa de ajuda?</span>
+        <span class="chat-agent-robot" aria-hidden="true">
+            <span class="robot-antenna"></span>
+            <span class="robot-head">
+                <span class="robot-eye robot-eye-left"></span>
+                <span class="robot-eye robot-eye-right"></span>
+                <span class="robot-mouth"></span>
+            </span>
+            <span class="robot-body">
+                <span class="robot-core"></span>
+            </span>
+        </span>
+    </button>
+    <div class="chat-agent-menu" id="chatAgentMenu" aria-hidden="true">
+        <p>Como posso ajudar?</p>
+        <a href="https://wa.me/5538999951478?text=Ol%C3%A1%2C%20vim%20pelo%20site%20WEB%20PULSE%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Quero orçamento</a>
+        <a href="https://wa.me/5538999951478?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20os%20tipos%20de%20site%20da%20WEB%20PULSE." target="_blank" rel="noopener">Ver tipos de site</a>
+        <a href="https://wa.me/5538999951478?text=Ol%C3%A1%2C%20preciso%20tirar%20uma%20d%C3%BAvida%20sobre%20cria%C3%A7%C3%A3o%20de%20site." target="_blank" rel="noopener">Tirar uma dúvida</a>
+    </div>
+    </div>
 <script type="importmap">
 {
     "imports": {
@@ -410,7 +438,7 @@ https://templatemo.com/tm-596-electric-xtra
     }
 }
 </script>
-<script type="module" src="entry-model.js?v=9"></script>
-<script src="templatemo-electric-scripts.js?v=7"></script>
+<script type="module" src="entry-model.js?v=11"></script>
+<script src="templatemo-electric-scripts.js?v=10"></script>
 </body>
 </html>

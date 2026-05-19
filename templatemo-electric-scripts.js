@@ -167,8 +167,21 @@ https://templatemo.com/tm-596-electric-xtra
         // Form submission
         document.getElementById('contactForm').addEventListener('submit', function(e) {
             e.preventDefault();
-            // Add your form submission logic here
-            alert('Message sent! We\'ll get back to you soon.');
+
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const subject = document.getElementById('subject').value.trim();
+            const message = document.getElementById('message').value.trim();
+            const whatsappNumber = '5538999951478';
+            const whatsappMessage = [
+                'Olá, vim pelo site WEB PULSE.',
+                `Nome: ${name}`,
+                `Email: ${email}`,
+                `Assunto: ${subject}`,
+                `Mensagem: ${message}`
+            ].join('\n');
+
+            window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`, '_blank', 'noopener');
             this.reset();
         });
 
@@ -226,9 +239,38 @@ https://templatemo.com/tm-596-electric-xtra
             });
         }
 
+        // Chat agent menu
+        const chatAgentButton = document.getElementById('chatAgentButton');
+        const chatAgentMenu = document.getElementById('chatAgentMenu');
+
+        function closeChatAgentMenu() {
+            if (!chatAgentButton || !chatAgentMenu) return;
+
+            chatAgentMenu.classList.remove('active');
+            chatAgentMenu.setAttribute('aria-hidden', 'true');
+            chatAgentButton.setAttribute('aria-expanded', 'false');
+        }
+
+        if (chatAgentButton && chatAgentMenu) {
+            chatAgentButton.addEventListener('click', event => {
+                event.stopPropagation();
+                const isOpen = chatAgentMenu.classList.toggle('active');
+
+                chatAgentMenu.setAttribute('aria-hidden', String(!isOpen));
+                chatAgentButton.setAttribute('aria-expanded', String(isOpen));
+            });
+
+            chatAgentMenu.addEventListener('click', event => {
+                event.stopPropagation();
+            });
+
+            document.addEventListener('click', closeChatAgentMenu);
+        }
+
         document.addEventListener('keydown', event => {
             if (event.key === 'Escape') {
                 closePortfolioModal();
+                closeChatAgentMenu();
             }
         });
 

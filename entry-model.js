@@ -67,12 +67,12 @@ if (canvas) {
         const size = box.getSize(new THREE.Vector3());
         const center = box.getCenter(new THREE.Vector3());
         const maxSize = Math.max(size.x, size.y, size.z);
-        const scale = maxSize > 0 ? 3.1 / maxSize : 1;
+        const scale = maxSize > 0 ? 1.95 / maxSize : 1;
 
         object.scale.setScalar(scale);
         object.position.set(-center.x * scale, -center.y * scale, -center.z * scale);
 
-        camera.position.set(0, 0.05, 4.1);
+        camera.position.set(0, 0.05, 4.4);
         camera.lookAt(0, 0, 0);
     }
 
